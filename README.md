@@ -3,7 +3,7 @@
 <h1 align="center">Hello World! I'm Kevin Sinatria Budiman</h1>
 <h3 align="center">Full Stack Web Developer & AI Enthusiast</h3>
 
-```jso
+```json
 {
   "about_me": {
     "headline": "Web Developer",
